@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>We Spot Turtles! — Signalez vos observations de tortues marines et aidez la science</title>
+  <meta name="description" content="Vous croisez des tortues marines ? Téléchargez l'application gratuite We Spot Turtles! (iOS &amp; Android) et signalez tortues, nids, traces et émergences. Vos observations aident les organismes de protection à agir.">
+  <link rel="canonical" href="https://www.wespotturtles.org/">
+  <link rel="alternate" hreflang="fr" href="https://www.wespotturtles.org/">
+  <link rel="alternate" hreflang="en" href="https://www.wespotturtles.org/en/">
+  <link rel="alternate" hreflang="x-default" href="https://www.wespotturtles.org/en/">
+  <meta name="theme-color" content="#041e2b">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="We Spot Turtles!">
+  <meta property="og:title" content="We Spot Turtles! — Vos observations de tortues marines comptent">
+  <meta property="og:description" content="Signalez tortues, nids, traces et émergences avec l'application gratuite We Spot Turtles!. Chaque observation aide les organismes de protection des tortues marines.">
+  <meta property="og:url" content="https://www.wespotturtles.org/">
+  <meta property="og:image" content="https://www.wespotturtles.org/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="We Spot Turtles! — application de science participative pour l'observation des tortues marines">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="We Spot Turtles! — Vos observations de tortues marines comptent">
+  <meta name="twitter:description" content="Signalez tortues, nids, traces et émergences avec l'application gratuite We Spot Turtles!.">
+  <meta name="twitter:image" content="https://www.wespotturtles.org/assets/og-image.png">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Polices -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/css/styles.css">
+  <script>document.documentElement.classList.remove('no-js');</script>
+
+  <!-- Données structurées -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.wespotturtles.org/#organization",
+        "name": "We Spot Turtles!",
+        "url": "https://www.wespotturtles.org/",
+        "logo": "https://www.wespotturtles.org/assets/og-image.png",
+        "description": "Projet de science participative dédié à l'observation et à la protection des tortues marines.",
+        "sameAs": [
+          "https://www.instagram.com/wespotturtles/",
+          "https://www.linkedin.com/company/we-spot-turtles"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.wespotturtles.org/#website",
+        "url": "https://www.wespotturtles.org/",
+        "name": "We Spot Turtles!",
+        "inLanguage": "fr",
+        "publisher": { "@id": "https://www.wespotturtles.org/#organization" }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://www.wespotturtles.org/#app",
+        "name": "We Spot Turtles!",
+        "operatingSystem": "iOS, Android",
+        "applicationCategory": "EducationalApplication",
+        "description": "Application gratuite de science participative : signalez vos observations de tortues marines (tortue, nid, trace, émergence) et aidez les organismes de protection.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "installUrl": [
+          "https://apps.apple.com/app/we-spot-turtles/id6452721917",
+          "https://play.google.com/store/apps/details?id=fr.altplusun.we_spot_turtles"
+        ],
+        "publisher": { "@id": "https://www.wespotturtles.org/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.wespotturtles.org/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "L'application We Spot Turtles! est-elle gratuite ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Oui, l'application est entièrement gratuite, sur iOS comme sur Android. Aucun achat intégré n'est nécessaire pour signaler vos observations." }
+          },
+          {
+            "@type": "Question",
+            "name": "Qui peut voir mes observations ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Vos observations ne sont pas publiques. Elles sont uniquement accessibles aux associations et organismes gouvernementaux impliqués dans la conservation des tortues marines." }
+          },
+          {
+            "@type": "Question",
+            "name": "Faut-il être un expert pour contribuer ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Non. L'application vous guide pas à pas : une photo, une position GPS et quelques indications suffisent. La reconnaissance automatique aide même à identifier l'espèce." }
+          },
+          {
+            "@type": "Question",
+            "name": "Que puis-je signaler avec l'application ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Quatre types d'observations : une tortue (en mer ou en plongée), un nid, des traces sur le sable et une émergence de bébés tortues." }
+          },
+          {
+            "@type": "Question",
+            "name": "Comment observer une tortue sans la déranger ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Gardez vos distances, ne touchez jamais l'animal, ne bloquez pas sa trajectoire et évitez le flash. L'application rappelle les bonnes pratiques d'observation respectueuse." }
+          },
+          {
+            "@type": "Question",
+            "name": "Où l'application fonctionne-t-elle ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Partout dans le monde. Où que vous croisiez une tortue marine, votre observation peut être enregistrée et transmise aux acteurs de la conservation." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <header class="site-header on-light">
+    <div class="container">
+      <a class="brand" href="/" aria-label="We Spot Turtles! — Accueil">
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <ellipse cx="24" cy="26" rx="13" ry="10" fill="#0b5c70"/>
+          <path d="M24 18c4 0 7.5 3.2 7.5 8s-3.5 8-7.5 8-7.5-3.2-7.5-8 3.5-8 7.5-8z" fill="#49d6d0"/>
+          <path d="M24 20.5l4.6 3.3-1.8 5.4h-5.6l-1.8-5.4z" fill="#0b5c70"/>
+          <circle cx="24" cy="12.5" r="4" fill="#0b5c70"/>
+          <path d="M9 22c-2.5-1-4.5-.5-6 1 1.8 1.5 4 1.8 6.5 1.2z" fill="#0b5c70"/>
+          <path d="M39 22c2.5-1 4.5-.5 6 1-1.8 1.5-4 1.8-6.5 1.2z" fill="#0b5c70"/>
+          <path d="M13 34c-1.8 1.2-2.5 2.8-2.2 4.6 1.9-.3 3.4-1.4 4.4-3.2z" fill="#0b5c70"/>
+          <path d="M35 34c1.8 1.2 2.5 2.8 2.2 4.6-1.9-.3-3.4-1.4-4.4-3.2z" fill="#0b5c70"/>
+        </svg>
+        We&nbsp;Spot&nbsp;Turtles!
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="#observations">Observations</a></li>
+          <li><a href="#comment">Comment ça marche</a></li>
+          <li><a href="#donnees">Les données</a></li>
+          <li><a href="#partenaires">Partenaires</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="lang-switch" href="/en/" lang="en" hreflang="en" aria-label="Switch to English">EN</a>
+        <a class="btn btn-deep header-cta" href="#telecharger">Télécharger l’app</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="visually-hidden">Ouvrir le menu</span>
+          <span class="bar" aria-hidden="true"></span>
+          <span class="bar" aria-hidden="true"></span>
+          <span class="bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Palier 0 m — La surface ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <svg class="hero-turtle" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
+        <ellipse cx="55" cy="42" rx="30" ry="21" fill="#04303f"/>
+        <circle cx="93" cy="34" r="9" fill="#04303f"/>
+        <path d="M30 28C20 22 12 22 4 28c8 7 16 8 26 5z" fill="#04303f"/>
+        <path d="M32 58c-8 5-11 10-10 17 8-1 13-5 17-12z" fill="#04303f"/>
+      </svg>
+
+      <div class="container">
+        <div>
+          <p class="eyebrow">Science participative · Tortues marines</p>
+          <h1 id="hero-title">Vous voyez des tortues. <em>La science, non.</em></h1>
+          <p class="lede">Transformez chaque rencontre en donnée de conservation. Avec l’application gratuite <strong>We&nbsp;Spot&nbsp;Turtles!</strong>, signalez tortues, nids, traces et émergences en quelques secondes — et donnez aux organismes de protection les moyens d’agir.</p>
+
+          <div class="store-buttons" id="telecharger">
+            <a class="store-btn" href="https://apps.apple.com/app/we-spot-turtles/id6452721917" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.05 12.54c-.03-2.89 2.36-4.28 2.47-4.35-1.35-1.97-3.44-2.24-4.18-2.27-1.78-.18-3.47 1.05-4.37 1.05-.9 0-2.29-1.02-3.77-1-1.94.03-3.72 1.13-4.72 2.86-2.01 3.49-.51 8.66 1.45 11.49.96 1.39 2.1 2.94 3.6 2.88 1.45-.06 2-.93 3.75-.93s2.24.93 3.77.9c1.56-.03 2.55-1.41 3.5-2.8 1.1-1.61 1.56-3.17 1.58-3.25-.03-.02-3.04-1.17-3.08-4.58zM14.16 4.1c.8-.97 1.34-2.32 1.19-3.66-1.15.05-2.55.77-3.38 1.74-.74.85-1.39 2.22-1.22 3.53 1.29.1 2.6-.65 3.41-1.61z"/></svg>
+              <span><span class="store-kicker">Télécharger sur</span><span class="store-name">App&nbsp;Store</span></span>
+            </a>
+            <a class="store-btn" href="https://play.google.com/store/apps/details?id=fr.altplusun.we_spot_turtles" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3.6 1.8c-.36.38-.6.97-.6 1.73v16.93c0 .77.24 1.36.6 1.74l.1.09L13.24 12.8v-.22L3.7 1.71l-.1.09zm12.94 13.3l-3.3-3.3v-.22l3.3-3.3.08.04 3.9 2.22c1.12.63 1.12 1.67 0 2.31l-3.9 2.21-.08.04zm-.08-6.9L13.24 11 4.4 2.17c.4-.42 1.05-.47 1.79-.05l10.27 5.98zm0 7.6L6.19 21.77c-.74.43-1.4.38-1.79-.04L13.24 13l3.22 2.8z"/></svg>
+              <span><span class="store-kicker">Disponible sur</span><span class="store-name">Google&nbsp;Play</span></span>
+            </a>
+          </div>
+          <p class="hero-note">Gratuite · iOS &amp; Android · Partout dans le monde</p>
+        </div>
+
+        <div class="reveal" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-screen">
+              <span class="phone-notch"></span>
+              <div class="phone-map">
+                <svg viewBox="0 0 260 340" preserveAspectRatio="xMidYMid slice" focusable="false">
+                  <rect width="260" height="340" fill="#07425a"/>
+                  <path d="M0 80 Q65 55 130 80 T260 80 V0 H0 Z" fill="#0b5c70"/>
+                  <path d="M0 190 Q80 160 160 195 T320 190 V340 H0 Z" fill="#053349"/>
+                  <ellipse cx="70" cy="120" rx="34" ry="14" fill="#f5e9d7" opacity="0.9"/>
+                  <ellipse cx="205" cy="235" rx="26" ry="11" fill="#f5e9d7" opacity="0.85"/>
+                  <g fill="#ffd166">
+                    <circle cx="88" cy="106" r="7"/>
+                    <circle cx="150" cy="170" r="7"/>
+                    <circle cx="196" cy="222" r="7"/>
+                    <circle cx="60" cy="250" r="7"/>
+                  </g>
+                  <g fill="none" stroke="#49d6d0" stroke-width="2" stroke-dasharray="4 6" opacity="0.7">
+                    <path d="M88 106 C110 130 130 150 150 170"/>
+                    <path d="M150 170 C170 190 182 205 196 222"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="phone-card">
+                <strong>Tortue verte observée</strong>
+                Lagon de Moorea · 09:42
+                <span class="tag">Transmis aux organismes</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <svg class="hero-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M0 45 C240 90 480 0 720 40 C960 80 1200 10 1440 50 L1440 90 L0 90 Z" fill="#0b5c70" opacity="0.35"/>
+        <path d="M0 60 C260 100 520 20 780 55 C1040 90 1260 30 1440 65 L1440 90 L0 90 Z" fill="#0b5c70"/>
+      </svg>
+    </section>
+
+    <!-- ===== Palier −10 m — Le constat ===== -->
+    <section class="section constat" id="constat" aria-labelledby="constat-title" data-depth="10">
+      <div class="container">
+        <p class="eyebrow reveal">Le constat</p>
+        <h2 id="constat-title" class="reveal">Une association ne peut pas être partout. <em>Vous, si.</em></h2>
+        <p class="lede reveal reveal-delay-1">Les acteurs de la conservation agissent localement, mais les tortues marines parcourent des millions de kilomètres carrés d’océan. Pendant ce temps, les habitants, les touristes et les plongeurs en croisent tous les jours — sans que ces rencontres ne servent la science. We&nbsp;Spot&nbsp;Turtles! est le pont qui manquait.</p>
+
+        <div class="constat-grid">
+          <div class="fact reveal">
+            <span class="fact-figure">6 / 7</span>
+            <p>Six des sept espèces de tortues marines sont classées menacées ou en danger d’extinction.</p>
+          </div>
+          <div class="fact reveal reveal-delay-1">
+            <span class="fact-figure">Des millions de km²</span>
+            <p>Les territoires à surveiller sont immenses : aucune équipe de terrain ne peut les couvrir seule.</p>
+          </div>
+          <div class="fact reveal reveal-delay-2">
+            <span class="fact-figure">Tous les jours</span>
+            <p>Des tortues sont croisées quotidiennement par des locaux, des voyageurs et des plongeurs comme vous.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Locaux <span class="dot">•</span> Touristes <span class="dot">•</span> Plongeurs <span class="dot">•</span> Pêcheurs <span class="dot">•</span> Guides <span class="dot">•</span> Navigateurs <span class="dot">•</span> Familles <span class="dot">•</span></span>
+          <span>Locaux <span class="dot">•</span> Touristes <span class="dot">•</span> Plongeurs <span class="dot">•</span> Pêcheurs <span class="dot">•</span> Guides <span class="dot">•</span> Navigateurs <span class="dot">•</span> Familles <span class="dot">•</span></span>
+        </div>
+      </div>
+      <p class="visually-hidden">Locaux, touristes, plongeurs, pêcheurs, guides, navigateurs, familles : tout le monde peut contribuer.</p>
+    </section>
+
+    <div class="fade-band fade-ocean-reef" aria-hidden="true"></div>
+
+    <!-- ===== Palier −20 m — Les 4 observations ===== -->
+    <section class="section observations" id="observations" aria-labelledby="obs-title" data-depth="20">
+      <div class="container">
+        <p class="eyebrow reveal">Que peut-on signaler ?</p>
+        <h2 id="obs-title" class="reveal">Quatre observations. <em>Une seule mission.</em></h2>
+        <p class="lede reveal reveal-delay-1">En mer comme sur la plage, chaque signe de vie compte. L’application vous guide pour enregistrer chaque type d’observation en quelques gestes.</p>
+
+        <ul class="obs-grid" role="list">
+          <li class="obs-card reveal">
+            <span class="obs-num" aria-hidden="true">01</span>
+            <span class="obs-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <ellipse cx="15" cy="17" rx="9" ry="6.5"/>
+                <path d="M15 12.5l4 2.9-1.5 4.7h-5l-1.5-4.7z"/>
+                <circle cx="26" cy="13.5" r="2.5"/>
+                <path d="M7 13c-2-1.5-4-1.7-6-.7 1.5 1.6 3.4 2.2 5.5 1.9"/>
+                <path d="M9 22.5c-1.5 1-2.1 2.3-2 4 1.6-.3 2.8-1.2 3.6-2.7"/>
+              </svg>
+            </span>
+            <h3>Tortue</h3>
+            <p>Une rencontre en mer, en plongée, en snorkeling ou depuis le bateau ? Photographiez-la à distance et signalez-la.</p>
+          </li>
+          <li class="obs-card reveal reveal-delay-1">
+            <span class="obs-num" aria-hidden="true">02</span>
+            <span class="obs-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M4 24c3-2 6-3 12-3s9 1 12 3"/>
+                <ellipse cx="16" cy="15" rx="7" ry="5"/>
+                <circle cx="13" cy="14" r="1.6"/>
+                <circle cx="19" cy="14" r="1.6"/>
+                <circle cx="16" cy="17.5" r="1.6"/>
+              </svg>
+            </span>
+            <h3>Nid</h3>
+            <p>Une ponte repérée sur la plage ? Sa position précise aide les équipes à protéger le site jusqu’à l’éclosion.</p>
+          </li>
+          <li class="obs-card reveal reveal-delay-2">
+            <span class="obs-num" aria-hidden="true">03</span>
+            <span class="obs-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M6 26c4-4 6-8 6-12"/>
+                <path d="M20 26c4-4 6-8 6-12"/>
+                <path d="M9.5 23h2M9.8 19h2M10.5 15h2M23.5 23h2M23.8 19h2M24.5 15h2" stroke-width="1.5"/>
+              </svg>
+            </span>
+            <h3>Trace</h3>
+            <p>Des empreintes dans le sable révèlent le passage d’une femelle. Même sans tortue visible, c’est une donnée précieuse.</p>
+          </li>
+          <li class="obs-card reveal reveal-delay-3">
+            <span class="obs-num" aria-hidden="true">04</span>
+            <span class="obs-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <ellipse cx="16" cy="22" rx="5" ry="3.5"/>
+                <circle cx="21.5" cy="19.5" r="1.8"/>
+                <path d="M16 10V6M9 12l-2.5-3M23 12l2.5-3M5.5 18H2M26.5 18H30" stroke-width="1.5"/>
+              </svg>
+            </span>
+            <h3>Émergence</h3>
+            <p>Des bébés tortues rejoignent l’océan ? Ce moment rare confirme le succès d’un nid et guide les suivis futurs.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="fade-band fade-reef-depth" aria-hidden="true"></div>
+
+    <!-- ===== Palier −30 m — Comment ça marche ===== -->
+    <section class="section how" id="comment" aria-labelledby="how-title" data-depth="30">
+      <div class="container">
+        <p class="eyebrow reveal">Comment ça marche</p>
+        <h2 id="how-title" class="reveal">Trois gestes, <em>zéro dérangement.</em></h2>
+
+        <ol class="steps">
+          <li class="reveal">
+            <h3>Observez, sans déranger</h3>
+            <p>Gardez vos distances, pas de flash, pas de contact. L’application rappelle les bonnes pratiques pour une observation respectueuse et non intrusive.</p>
+          </li>
+          <li class="reveal reveal-delay-1">
+            <h3>Photographiez &amp; localisez</h3>
+            <p>Une photo suffit. L’application enregistre automatiquement la position GPS, la date et l’heure, puis vous demande quelques détails sur l’activité observée.</p>
+          </li>
+          <li class="reveal reveal-delay-2">
+            <h3>Transmettez à la science</h3>
+            <p>Votre observation part directement vers les associations et organismes de protection. Vous êtes tenu au courant de l’impact de votre contribution.</p>
+          </li>
+        </ol>
+
+        <div class="ml-callout reveal">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <rect x="5" y="5" width="22" height="22" rx="4"/>
+            <path d="M5 12h22M5 20h22M12 5v22M20 5v22" opacity="0.5"/>
+            <circle cx="16" cy="16" r="4.5"/>
+          </svg>
+          <div>
+            <h3>L’IA qui reconnaît chaque tortue</h3>
+            <p>Notre modèle de reconnaissance analyse les écailles faciales de la tortue photographiée : il identifie l’espèce et attribue un code unique à chaque individu. Une même tortue revue des années plus tard, à des kilomètres de là, est reconnue — sans balise, sans capture, sans stress.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="fade-band fade-depth-abyss" aria-hidden="true"></div>
+
+    <!-- ===== Palier −40 m — Les données ===== -->
+    <section class="section data" id="donnees" aria-labelledby="data-title" data-depth="40">
+      <div class="container">
+        <div>
+          <p class="eyebrow reveal">Pour les organismes de protection</p>
+          <h2 id="data-title" class="reveal">Des données de terrain, <em>à l’échelle d’un océan.</em></h2>
+          <p class="lede reveal reveal-delay-1">Les observations collectées ne sont jamais publiques : elles sont réservées aux associations et organismes gouvernementaux engagés dans la conservation des tortues marines.</p>
+          <ul class="data-points" role="list">
+            <li class="reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M3 12h18" opacity="0.4"/><circle cx="12" cy="12" r="9"/></svg>
+              <div>
+                <strong>Comprendre les comportements</strong>
+                <span>Zones de nourrissage, couloirs de déplacement, sites de ponte : les données dessinent la vie réelle des populations.</span>
+              </div>
+            </li>
+            <li class="reveal reveal-delay-1">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>
+              <div>
+                <strong>Évaluer les populations</strong>
+                <span>L’identification individuelle par IA permet un suivi non invasif des effectifs, année après année.</span>
+              </div>
+            </li>
+            <li class="reveal reveal-delay-2">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+              <div>
+                <strong>Prioriser la protection</strong>
+                <span>Les organismes identifient les zones critiques et concentrent leurs moyens là où l’impact est maximal.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="data-visual reveal">
+          <svg viewBox="0 0 420 300" role="img" aria-labelledby="chart-title chart-desc" focusable="false">
+            <title id="chart-title">Illustration : croissance des observations partagées</title>
+            <desc id="chart-desc">Graphique illustratif montrant l’augmentation du nombre d’observations transmises aux organismes de protection au fil des saisons.</desc>
+            <g stroke="rgba(242,251,250,0.12)" stroke-width="1">
+              <line x1="40" y1="40" x2="40" y2="250"/>
+              <line x1="40" y1="250" x2="400" y2="250"/>
+              <line x1="40" y1="180" x2="400" y2="180" stroke-dasharray="3 6"/>
+              <line x1="40" y1="110" x2="400" y2="110" stroke-dasharray="3 6"/>
+            </g>
+            <path d="M40 235 C110 225 150 205 210 175 C270 145 320 110 400 65" fill="none" stroke="#49d6d0" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M40 235 C110 225 150 205 210 175 C270 145 320 110 400 65 L400 250 L40 250 Z" fill="rgba(73,214,208,0.12)"/>
+            <g fill="#ffd166">
+              <circle cx="120" cy="216" r="5"/>
+              <circle cx="210" cy="175" r="5"/>
+              <circle cx="305" cy="120" r="5"/>
+              <circle cx="400" cy="65" r="6"/>
+            </g>
+            <text x="40" y="278" fill="#b8dce2" font-size="14" font-family="sans-serif">Saison 1</text>
+            <text x="340" y="278" fill="#b8dce2" font-size="14" font-family="sans-serif">Saison 4</text>
+          </svg>
+          <figcaption>Chaque téléchargement démultiplie la couverture du terrain : plus d’yeux, plus de données, plus de tortues protégées.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="fade-band fade-abyss-night" aria-hidden="true"></div>
+
+    <!-- ===== Retour au rivage — Partenaires ===== -->
+    <section class="section partners" id="partenaires" aria-labelledby="partners-title">
+      <div class="container">
+        <p class="eyebrow reveal">Ils s’engagent à nos côtés</p>
+        <h2 id="partners-title" class="reveal">Des partenaires qui portent la mission</h2>
+        <p class="lede reveal reveal-delay-1">Compagnies, associations et institutions unissent leurs forces pour que chaque observation compte.</p>
+
+        <ul class="partner-grid" role="list">
+          <li class="partner-card reveal">
+            <span class="partner-name">Air Tahiti</span>
+            <span class="partner-role">Compagnie aérienne partenaire — Polynésie française</span>
+          </li>
+          <li class="partner-card reveal reveal-delay-1">
+            <span class="partner-name">Te mana o te moana</span>
+            <span class="partner-role">Association de protection des tortues marines et de l’océan</span>
+          </li>
+          <li class="partner-card partner-join reveal reveal-delay-2">
+            <span class="partner-name">Votre organisation ?</span>
+            <span class="partner-role">Rejoignez le réseau et accédez aux données de conservation. <a href="https://www.linkedin.com/company/we-spot-turtles" rel="noopener">Contactez-nous</a></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== L’histoire ===== -->
+    <section class="section story" id="histoire" aria-labelledby="story-title">
+      <div class="container">
+        <div>
+          <p class="eyebrow reveal">Notre histoire</p>
+          <h2 id="story-title" class="reveal">Née d’une rencontre <em>entre deux océans</em></h2>
+          <p class="reveal reveal-delay-1">Tout commence sur l’atoll de Tetiaroa, en Polynésie française, où Nicolas participe à une mission d’éco-volontariat de suivi des pontes aux côtés de l’association Te&nbsp;mana&nbsp;o&nbsp;te&nbsp;moana. De retour en France, devenu développeur mobile, il n’a qu’une idée : mettre ses compétences au service de celles et ceux qui protègent les tortues.</p>
+          <p class="reveal reveal-delay-2">À l’autre bout du monde, Caitlin, biologiste passionnée ayant grandi sur la côte ouest de l’Australie, imagine une application pour apprendre au public à observer les tortues sans les déranger — et faire de chaque rencontre une contribution à la science. Début 2023, leurs chemins se croisent. We&nbsp;Spot&nbsp;Turtles! est né.</p>
+          <blockquote class="reveal reveal-delay-2">
+            <p>Chaque tortue croisée est une donnée qui dort. Nous la réveillons.</p>
+            <footer>Caitlin &amp; Nicolas, co-fondateurs</footer>
+          </blockquote>
+        </div>
+
+        <div class="story-visual reveal" aria-hidden="true">
+          <svg viewBox="0 0 520 400" focusable="false">
+            <rect width="520" height="400" fill="#050d1c"/>
+            <circle cx="420" cy="70" r="38" fill="#f5e9d7" opacity="0.9"/>
+            <circle cx="404" cy="62" r="34" fill="#050d1c"/>
+            <g fill="#f2fbfa" opacity="0.8">
+              <circle cx="60" cy="50" r="1.8"/><circle cx="140" cy="90" r="1.2"/><circle cx="230" cy="40" r="1.5"/>
+              <circle cx="310" cy="100" r="1.2"/><circle cx="90" cy="140" r="1.3"/><circle cx="480" cy="150" r="1.4"/>
+              <circle cx="200" cy="130" r="1"/><circle cx="360" cy="60" r="1.2"/>
+            </g>
+            <path d="M0 260 Q130 235 260 255 T520 250 V400 H0 Z" fill="#0b2233"/>
+            <path d="M0 300 Q130 280 260 296 T520 292 V400 H0 Z" fill="#f5e9d7" opacity="0.16"/>
+            <ellipse cx="180" cy="330" rx="34" ry="20" fill="#0b5c70"/>
+            <circle cx="219" cy="318" r="10" fill="#0b5c70"/>
+            <path d="M150 322c-10-6-19-7-28-3 7 8 16 10 26 8z" fill="#0b5c70"/>
+            <path d="M162 348c-7 5-9 10-8 16 7-1 12-5 15-11z" fill="#0b5c70"/>
+            <path d="M226 344c5 4 6 9 5 14-6-1-10-4-13-10z" fill="#0b5c70"/>
+            <g stroke="#f5e9d7" stroke-width="2" opacity="0.5" stroke-linecap="round">
+              <path d="M255 355c8-2 15-2 22 0M285 350c8-2 15-2 22 0M315 345c8-2 15-2 22 0"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="fade-band fade-night-deep" aria-hidden="true"></div>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <p class="eyebrow reveal">Questions fréquentes</p>
+        <h2 id="faq-title" class="reveal">Tout ce qu’il faut savoir avant de plonger</h2>
+
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>L’application est-elle gratuite&nbsp;?</summary>
+            <div class="faq-answer">
+              <p>Oui, entièrement gratuite, sur iOS comme sur Android. Aucun achat intégré n’est nécessaire pour signaler vos observations.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Qui peut voir mes observations&nbsp;?</summary>
+            <div class="faq-answer">
+              <p>Vos observations ne sont pas publiques. Elles sont uniquement accessibles aux associations et organismes gouvernementaux impliqués dans la conservation des tortues marines. C’est une protection essentielle contre le braconnage et le dérangement des sites sensibles.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Faut-il être un expert pour contribuer&nbsp;?</summary>
+            <div class="faq-answer">
+              <p>Pas du tout. L’application vous guide pas à pas : une photo, une position GPS et quelques indications suffisent. La reconnaissance automatique des écailles faciales aide même à identifier l’espèce à votre place.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Comment observer une tortue sans la déranger&nbsp;?</summary>
+            <div class="faq-answer">
+              <p>Gardez vos distances, ne touchez jamais l’animal, ne bloquez pas sa trajectoire et n’utilisez pas de flash. Sur la plage, restez en retrait des nids et des femelles en ponte, lumières éteintes.</p>
+              <p>L’application détaille les bonnes pratiques d’observation respectueuse pour chaque situation.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Où l’application fonctionne-t-elle&nbsp;?</summary>
+            <div class="faq-answer">
+              <p>Partout dans le monde. De la Polynésie française à l’Australie, des Antilles à la Méditerranée : où que vous croisiez une tortue marine, votre observation compte.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Que faire si je trouve une tortue blessée ou en difficulté&nbsp;?</summary>
+            <div class="faq-answer">
+              <p>Ne la manipulez pas et contactez immédiatement les autorités locales ou le réseau d’échouage de votre région. Signalez ensuite l’observation dans l’application pour que les organismes compétents en gardent la trace.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA final — l’émergence ===== -->
+    <section class="finale" aria-labelledby="finale-title">
+      <div class="stars" aria-hidden="true">
+        <svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <g fill="#f2fbfa">
+            <circle cx="120" cy="80" r="1.6" opacity="0.9"/><circle cx="340" cy="140" r="1.1" opacity="0.7"/>
+            <circle cx="560" cy="60" r="1.4" opacity="0.8"/><circle cx="760" cy="180" r="1.1" opacity="0.6"/>
+            <circle cx="980" cy="90" r="1.5" opacity="0.9"/><circle cx="1200" cy="150" r="1.2" opacity="0.7"/>
+            <circle cx="1350" cy="60" r="1.5" opacity="0.8"/><circle cx="220" cy="220" r="1" opacity="0.6"/>
+            <circle cx="660" cy="260" r="1.2" opacity="0.5"/><circle cx="1100" cy="240" r="1" opacity="0.6"/>
+            <circle cx="460" cy="200" r="1.3" opacity="0.7"/><circle cx="880" cy="40" r="1.2" opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="container">
+        <p class="eyebrow reveal">Ce soir, quelque part, un nid éclot</p>
+        <h2 id="finale-title" class="reveal">La prochaine observation peut tout changer. <em>Faites-la compter.</em></h2>
+        <p class="lede reveal reveal-delay-1">Téléchargez We&nbsp;Spot&nbsp;Turtles! et rejoignez la communauté mondiale qui veille sur les tortues marines.</p>
+
+        <div class="store-buttons reveal reveal-delay-2">
+          <a class="store-btn on-dark" href="https://apps.apple.com/app/we-spot-turtles/id6452721917" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.05 12.54c-.03-2.89 2.36-4.28 2.47-4.35-1.35-1.97-3.44-2.24-4.18-2.27-1.78-.18-3.47 1.05-4.37 1.05-.9 0-2.29-1.02-3.77-1-1.94.03-3.72 1.13-4.72 2.86-2.01 3.49-.51 8.66 1.45 11.49.96 1.39 2.1 2.94 3.6 2.88 1.45-.06 2-.93 3.75-.93s2.24.93 3.77.9c1.56-.03 2.55-1.41 3.5-2.8 1.1-1.61 1.56-3.17 1.58-3.25-.03-.02-3.04-1.17-3.08-4.58zM14.16 4.1c.8-.97 1.34-2.32 1.19-3.66-1.15.05-2.55.77-3.38 1.74-.74.85-1.39 2.22-1.22 3.53 1.29.1 2.6-.65 3.41-1.61z"/></svg>
+            <span><span class="store-kicker">Télécharger sur</span><span class="store-name">App&nbsp;Store</span></span>
+          </a>
+          <a class="store-btn on-dark" href="https://play.google.com/store/apps/details?id=fr.altplusun.we_spot_turtles" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3.6 1.8c-.36.38-.6.97-.6 1.73v16.93c0 .77.24 1.36.6 1.74l.1.09L13.24 12.8v-.22L3.7 1.71l-.1.09zm12.94 13.3l-3.3-3.3v-.22l3.3-3.3.08.04 3.9 2.22c1.12.63 1.12 1.67 0 2.31l-3.9 2.21-.08.04zm-.08-6.9L13.24 11 4.4 2.17c.4-.42 1.05-.47 1.79-.05l10.27 5.98zm0 7.6L6.19 21.77c-.74.43-1.4.38-1.79-.04L13.24 13l3.22 2.8z"/></svg>
+            <span><span class="store-kicker">Disponible sur</span><span class="store-name">Google&nbsp;Play</span></span>
+          </a>
+        </div>
+
+        <svg class="hatchlings" viewBox="0 0 420 90" aria-hidden="true" focusable="false">
+          <path d="M0 70 Q105 55 210 66 T420 62 V90 H0 Z" fill="#f5e9d7" opacity="0.14"/>
+          <g fill="#49d6d0">
+            <ellipse cx="80" cy="62" rx="13" ry="8"/><circle cx="95" cy="57" r="4.5"/>
+            <ellipse cx="210" cy="55" rx="11" ry="7"/><circle cx="223" cy="51" r="4"/>
+            <ellipse cx="330" cy="64" rx="12" ry="7.5"/><circle cx="344" cy="59" r="4.2"/>
+          </g>
+          <g stroke="#f5e9d7" stroke-width="1.6" opacity="0.4" stroke-linecap="round">
+            <path d="M40 74c6-1.5 11-1.5 16 0M120 70c6-1.5 11-1.5 16 0M175 64c6-1.5 11-1.5 16 0M255 62c6-1.5 11-1.5 16 0M295 70c6-1.5 11-1.5 16 0M370 70c6-1.5 11-1.5 16 0"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/" aria-label="We Spot Turtles! — Accueil">
+            <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <ellipse cx="24" cy="26" rx="13" ry="10" fill="#49d6d0"/>
+              <path d="M24 18c4 0 7.5 3.2 7.5 8s-3.5 8-7.5 8-7.5-3.2-7.5-8 3.5-8 7.5-8z" fill="#0b5c70"/>
+              <path d="M24 20.5l4.6 3.3-1.8 5.4h-5.6l-1.8-5.4z" fill="#49d6d0"/>
+              <circle cx="24" cy="12.5" r="4" fill="#49d6d0"/>
+              <path d="M9 22c-2.5-1-4.5-.5-6 1 1.8 1.5 4 1.8 6.5 1.2z" fill="#49d6d0"/>
+              <path d="M39 22c2.5-1 4.5-.5 6 1-1.8 1.5-4 1.8-6.5 1.2z" fill="#49d6d0"/>
+              <path d="M13 34c-1.8 1.2-2.5 2.8-2.2 4.6 1.9-.3 3.4-1.4 4.4-3.2z" fill="#49d6d0"/>
+              <path d="M35 34c1.8 1.2 2.5 2.8 2.2 4.6-1.9-.3-3.4-1.4-4.4-3.2z" fill="#49d6d0"/>
+            </svg>
+            We&nbsp;Spot&nbsp;Turtles!
+          </a>
+          <p>La science participative au service des tortues marines. Observez, signalez, protégez — partout dans le monde.</p>
+        </div>
+        <nav aria-label="Liens du site">
+          <h2>Explorer</h2>
+          <ul>
+            <li><a href="#observations">Les observations</a></li>
+            <li><a href="#comment">Comment ça marche</a></li>
+            <li><a href="#donnees">Les données</a></li>
+            <li><a href="#partenaires">Partenaires</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Télécharger &amp; suivre</h2>
+          <ul>
+            <li><a href="https://apps.apple.com/app/we-spot-turtles/id6452721917" rel="noopener">App Store (iOS)</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=fr.altplusun.we_spot_turtles" rel="noopener">Google Play (Android)</a></li>
+            <li><a href="https://www.instagram.com/wespotturtles/" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/company/we-spot-turtles" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 We Spot Turtles! — Tous droits réservés.</p>
+        <p><a href="/en/" lang="en" hreflang="en">English version</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Profondimètre (décoratif) -->
+  <div class="depth-meter" aria-hidden="true" data-depth-meter hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" focusable="false"><path d="M12 3v14M12 21v-1M7 12l5 5 5-5" opacity="0.9"/></svg>
+    <span data-depth-value>0 m</span>
+  </div>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

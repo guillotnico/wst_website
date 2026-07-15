@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>We Spot Turtles! — Report your sea turtle sightings and power conservation science</title>
+  <meta name="description" content="Do you spot sea turtles? Download the free We Spot Turtles! app (iOS &amp; Android) and report turtles, nests, tracks and hatchling emergences. Your sightings help conservation organizations take action.">
+  <link rel="canonical" href="https://www.wespotturtles.org/en/">
+  <link rel="alternate" hreflang="fr" href="https://www.wespotturtles.org/">
+  <link rel="alternate" hreflang="en" href="https://www.wespotturtles.org/en/">
+  <link rel="alternate" hreflang="x-default" href="https://www.wespotturtles.org/en/">
+  <meta name="theme-color" content="#041e2b">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="We Spot Turtles!">
+  <meta property="og:title" content="We Spot Turtles! — Your sea turtle sightings matter">
+  <meta property="og:description" content="Report turtles, nests, tracks and emergences with the free We Spot Turtles! app. Every sighting helps sea turtle conservation organizations.">
+  <meta property="og:url" content="https://www.wespotturtles.org/en/">
+  <meta property="og:image" content="https://www.wespotturtles.org/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="We Spot Turtles! — citizen science app for sea turtle observation">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fr_FR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="We Spot Turtles! — Your sea turtle sightings matter">
+  <meta name="twitter:description" content="Report turtles, nests, tracks and emergences with the free We Spot Turtles! app.">
+  <meta name="twitter:image" content="https://www.wespotturtles.org/assets/og-image.png">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/css/styles.css">
+  <script>document.documentElement.classList.remove('no-js');</script>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.wespotturtles.org/#organization",
+        "name": "We Spot Turtles!",
+        "url": "https://www.wespotturtles.org/",
+        "logo": "https://www.wespotturtles.org/assets/og-image.png",
+        "description": "Citizen science project dedicated to sea turtle observation and conservation.",
+        "sameAs": [
+          "https://www.instagram.com/wespotturtles/",
+          "https://www.linkedin.com/company/we-spot-turtles"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.wespotturtles.org/en/#website",
+        "url": "https://www.wespotturtles.org/en/",
+        "name": "We Spot Turtles!",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://www.wespotturtles.org/#organization" }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://www.wespotturtles.org/#app",
+        "name": "We Spot Turtles!",
+        "operatingSystem": "iOS, Android",
+        "applicationCategory": "EducationalApplication",
+        "description": "Free citizen science app: report your sea turtle sightings (turtle, nest, tracks, emergence) and help conservation organizations.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "installUrl": [
+          "https://apps.apple.com/app/we-spot-turtles/id6452721917",
+          "https://play.google.com/store/apps/details?id=fr.altplusun.we_spot_turtles"
+        ],
+        "publisher": { "@id": "https://www.wespotturtles.org/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.wespotturtles.org/en/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the We Spot Turtles! app free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, the app is completely free on both iOS and Android. No in-app purchase is needed to report your sightings." }
+          },
+          {
+            "@type": "Question",
+            "name": "Who can see my sightings?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Your sightings are not public. They are only accessible to associations and government organizations involved in sea turtle conservation." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to be an expert to contribute?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. The app guides you step by step: a photo, a GPS position and a few details are enough. Automatic recognition even helps identify the species." }
+          },
+          {
+            "@type": "Question",
+            "name": "What can I report with the app?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Four types of observations: a turtle (at sea or while diving), a nest, tracks in the sand and a hatchling emergence." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I watch a turtle without disturbing it?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Keep your distance, never touch the animal, don't block its path and avoid flash photography. The app teaches respectful, non-intrusive observation practices." }
+          },
+          {
+            "@type": "Question",
+            "name": "Where does the app work?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Anywhere in the world. Wherever you encounter a sea turtle, your sighting can be recorded and shared with conservation stakeholders." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header on-light">
+    <div class="container">
+      <a class="brand" href="/en/" aria-label="We Spot Turtles! — Home">
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <ellipse cx="24" cy="26" rx="13" ry="10" fill="#0b5c70"/>
+          <path d="M24 18c4 0 7.5 3.2 7.5 8s-3.5 8-7.5 8-7.5-3.2-7.5-8 3.5-8 7.5-8z" fill="#49d6d0"/>
+          <path d="M24 20.5l4.6 3.3-1.8 5.4h-5.6l-1.8-5.4z" fill="#0b5c70"/>
+          <circle cx="24" cy="12.5" r="4" fill="#0b5c70"/>
+          <path d="M9 22c-2.5-1-4.5-.5-6 1 1.8 1.5 4 1.8 6.5 1.2z" fill="#0b5c70"/>
+          <path d="M39 22c2.5-1 4.5-.5 6 1-1.8 1.5-4 1.8-6.5 1.2z" fill="#0b5c70"/>
+          <path d="M13 34c-1.8 1.2-2.5 2.8-2.2 4.6 1.9-.3 3.4-1.4 4.4-3.2z" fill="#0b5c70"/>
+          <path d="M35 34c1.8 1.2 2.5 2.8 2.2 4.6-1.9-.3-3.4-1.4-4.4-3.2z" fill="#0b5c70"/>
+        </svg>
+        We&nbsp;Spot&nbsp;Turtles!
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#observations">Observations</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#data">The data</a></li>
+          <li><a href="#partners">Partners</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="lang-switch" href="/" lang="fr" hreflang="fr" aria-label="Passer en français">FR</a>
+        <a class="btn btn-deep header-cta" href="#download">Get the app</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="visually-hidden">Open menu</span>
+          <span class="bar" aria-hidden="true"></span>
+          <span class="bar" aria-hidden="true"></span>
+          <span class="bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== 0 m — The surface ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <svg class="hero-turtle" viewBox="0 0 120 80" aria-hidden="true" focusable="false">
+        <ellipse cx="55" cy="42" rx="30" ry="21" fill="#04303f"/>
+        <circle cx="93" cy="34" r="9" fill="#04303f"/>
+        <path d="M30 28C20 22 12 22 4 28c8 7 16 8 26 5z" fill="#04303f"/>
+        <path d="M32 58c-8 5-11 10-10 17 8-1 13-5 17-12z" fill="#04303f"/>
+      </svg>
+
+      <div class="container">
+        <div>
+          <p class="eyebrow">Citizen science · Sea turtles</p>
+          <h1 id="hero-title">You see turtles. <em>Science doesn’t.</em></h1>
+          <p class="lede">Turn every encounter into conservation data. With the free <strong>We&nbsp;Spot&nbsp;Turtles!</strong> app, report turtles, nests, tracks and emergences in seconds — and give conservation organizations the means to act.</p>
+
+          <div class="store-buttons" id="download">
+            <a class="store-btn" href="https://apps.apple.com/app/we-spot-turtles/id6452721917" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.05 12.54c-.03-2.89 2.36-4.28 2.47-4.35-1.35-1.97-3.44-2.24-4.18-2.27-1.78-.18-3.47 1.05-4.37 1.05-.9 0-2.29-1.02-3.77-1-1.94.03-3.72 1.13-4.72 2.86-2.01 3.49-.51 8.66 1.45 11.49.96 1.39 2.1 2.94 3.6 2.88 1.45-.06 2-.93 3.75-.93s2.24.93 3.77.9c1.56-.03 2.55-1.41 3.5-2.8 1.1-1.61 1.56-3.17 1.58-3.25-.03-.02-3.04-1.17-3.08-4.58zM14.16 4.1c.8-.97 1.34-2.32 1.19-3.66-1.15.05-2.55.77-3.38 1.74-.74.85-1.39 2.22-1.22 3.53 1.29.1 2.6-.65 3.41-1.61z"/></svg>
+              <span><span class="store-kicker">Download on the</span><span class="store-name">App&nbsp;Store</span></span>
+            </a>
+            <a class="store-btn" href="https://play.google.com/store/apps/details?id=fr.altplusun.we_spot_turtles" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3.6 1.8c-.36.38-.6.97-.6 1.73v16.93c0 .77.24 1.36.6 1.74l.1.09L13.24 12.8v-.22L3.7 1.71l-.1.09zm12.94 13.3l-3.3-3.3v-.22l3.3-3.3.08.04 3.9 2.22c1.12.63 1.12 1.67 0 2.31l-3.9 2.21-.08.04zm-.08-6.9L13.24 11 4.4 2.17c.4-.42 1.05-.47 1.79-.05l10.27 5.98zm0 7.6L6.19 21.77c-.74.43-1.4.38-1.79-.04L13.24 13l3.22 2.8z"/></svg>
+              <span><span class="store-kicker">Get it on</span><span class="store-name">Google&nbsp;Play</span></span>
+            </a>
+          </div>
+          <p class="hero-note">Free · iOS &amp; Android · Works worldwide</p>
+        </div>
+
+        <div class="reveal" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-screen">
+              <span class="phone-notch"></span>
+              <div class="phone-map">
+                <svg viewBox="0 0 260 340" preserveAspectRatio="xMidYMid slice" focusable="false">
+                  <rect width="260" height="340" fill="#07425a"/>
+                  <path d="M0 80 Q65 55 130 80 T260 80 V0 H0 Z" fill="#0b5c70"/>
+                  <path d="M0 190 Q80 160 160 195 T320 190 V340 H0 Z" fill="#053349"/>
+                  <ellipse cx="70" cy="120" rx="34" ry="14" fill="#f5e9d7" opacity="0.9"/>
+                  <ellipse cx="205" cy="235" rx="26" ry="11" fill="#f5e9d7" opacity="0.85"/>
+                  <g fill="#ffd166">
+                    <circle cx="88" cy="106" r="7"/>
+                    <circle cx="150" cy="170" r="7"/>
+                    <circle cx="196" cy="222" r="7"/>
+                    <circle cx="60" cy="250" r="7"/>
+                  </g>
+                  <g fill="none" stroke="#49d6d0" stroke-width="2" stroke-dasharray="4 6" opacity="0.7">
+                    <path d="M88 106 C110 130 130 150 150 170"/>
+                    <path d="M150 170 C170 190 182 205 196 222"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="phone-card">
+                <strong>Green turtle spotted</strong>
+                Moorea lagoon · 09:42
+                <span class="tag">Shared with organizations</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <svg class="hero-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M0 45 C240 90 480 0 720 40 C960 80 1200 10 1440 50 L1440 90 L0 90 Z" fill="#0b5c70" opacity="0.35"/>
+        <path d="M0 60 C260 100 520 20 780 55 C1040 90 1260 30 1440 65 L1440 90 L0 90 Z" fill="#0b5c70"/>
+      </svg>
+    </section>
+
+    <!-- ===== −10 m — The insight ===== -->
+    <section class="section constat" id="insight" aria-labelledby="insight-title" data-depth="10">
+      <div class="container">
+        <p class="eyebrow reveal">The insight</p>
+        <h2 id="insight-title" class="reveal">One organization can’t be everywhere. <em>You already are.</em></h2>
+        <p class="lede reveal reveal-delay-1">Conservation teams act locally, but sea turtles roam millions of square kilometres of ocean. Meanwhile, locals, tourists and divers encounter them every single day — encounters science never hears about. We&nbsp;Spot&nbsp;Turtles! is the missing bridge.</p>
+
+        <div class="constat-grid">
+          <div class="fact reveal">
+            <span class="fact-figure">6 / 7</span>
+            <p>Six of the seven sea turtle species are classified as threatened or endangered.</p>
+          </div>
+          <div class="fact reveal reveal-delay-1">
+            <span class="fact-figure">Millions of km²</span>
+            <p>The territories to monitor are vast: no field team can cover them alone.</p>
+          </div>
+          <div class="fact reveal reveal-delay-2">
+            <span class="fact-figure">Every day</span>
+            <p>Turtles are encountered daily by locals, travellers and divers just like you.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Locals <span class="dot">•</span> Tourists <span class="dot">•</span> Divers <span class="dot">•</span> Fishers <span class="dot">•</span> Guides <span class="dot">•</span> Sailors <span class="dot">•</span> Families <span class="dot">•</span></span>
+          <span>Locals <span class="dot">•</span> Tourists <span class="dot">•</span> Divers <span class="dot">•</span> Fishers <span class="dot">•</span> Guides <span class="dot">•</span> Sailors <span class="dot">•</span> Families <span class="dot">•</span></span>
+        </div>
+      </div>
+      <p class="visually-hidden">Locals, tourists, divers, fishers, guides, sailors, families: everyone can contribute.</p>
+    </section>
+
+    <div class="fade-band fade-ocean-reef" aria-hidden="true"></div>
+
+    <!-- ===== −20 m — The 4 observations ===== -->
+    <section class="section observations" id="observations" aria-labelledby="obs-title" data-depth="20">
+      <div class="container">
+        <p class="eyebrow reveal">What can you report?</p>
+        <h2 id="obs-title" class="reveal">Four observations. <em>One mission.</em></h2>
+        <p class="lede reveal reveal-delay-1">At sea or on the beach, every sign of life matters. The app guides you through recording each type of observation in just a few taps.</p>
+
+        <ul class="obs-grid" role="list">
+          <li class="obs-card reveal">
+            <span class="obs-num" aria-hidden="true">01</span>
+            <span class="obs-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <ellipse cx="15" cy="17" rx="9" ry="6.5"/>
+                <path d="M15 12.5l4 2.9-1.5 4.7h-5l-1.5-4.7z"/>
+                <circle cx="26" cy="13.5" r="2.5"/>
+                <path d="M7 13c-2-1.5-4-1.7-6-.7 1.5 1.6 3.4 2.2 5.5 1.9"/>
+                <path d="M9 22.5c-1.5 1-2.1 2.3-2 4 1.6-.3 2.8-1.2 3.6-2.7"/>
+              </svg>
+            </span>
+            <h3>Turtle</h3>
+            <p>An encounter at sea, while diving, snorkelling or from a boat? Photograph it from a distance and report it.</p>
+          </li>
+          <li class="obs-card reveal reveal-delay-1">
+            <span class="obs-num" aria-hidden="true">02</span>
+            <span class="obs-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M4 24c3-2 6-3 12-3s9 1 12 3"/>
+                <ellipse cx="16" cy="15" rx="7" ry="5"/>
+                <circle cx="13" cy="14" r="1.6"/>
+                <circle cx="19" cy="14" r="1.6"/>
+                <circle cx="16" cy="17.5" r="1.6"/>
+              </svg>
+            </span>
+            <h3>Nest</h3>
+            <p>Spotted a nesting site on the beach? Its precise location helps field teams protect the site until hatching.</p>
+          </li>
+          <li class="obs-card reveal reveal-delay-2">
+            <span class="obs-num" aria-hidden="true">03</span>
+            <span class="obs-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M6 26c4-4 6-8 6-12"/>
+                <path d="M20 26c4-4 6-8 6-12"/>
+                <path d="M9.5 23h2M9.8 19h2M10.5 15h2M23.5 23h2M23.8 19h2M24.5 15h2" stroke-width="1.5"/>
+              </svg>
+            </span>
+            <h3>Tracks</h3>
+            <p>Flipper prints in the sand reveal a female came ashore. Even without seeing the turtle, it’s precious data.</p>
+          </li>
+          <li class="obs-card reveal reveal-delay-3">
+            <span class="obs-num" aria-hidden="true">04</span>
+            <span class="obs-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <ellipse cx="16" cy="22" rx="5" ry="3.5"/>
+                <circle cx="21.5" cy="19.5" r="1.8"/>
+                <path d="M16 10V6M9 12l-2.5-3M23 12l2.5-3M5.5 18H2M26.5 18H30" stroke-width="1.5"/>
+              </svg>
+            </span>
+            <h3>Emergence</h3>
+            <p>Hatchlings racing to the ocean? This rare moment confirms a successful nest and guides future monitoring.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="fade-band fade-reef-depth" aria-hidden="true"></div>
+
+    <!-- ===== −30 m — How it works ===== -->
+    <section class="section how" id="how-it-works" aria-labelledby="how-title" data-depth="30">
+      <div class="container">
+        <p class="eyebrow reveal">How it works</p>
+        <h2 id="how-title" class="reveal">Three steps, <em>zero disturbance.</em></h2>
+
+        <ol class="steps">
+          <li class="reveal">
+            <h3>Observe respectfully</h3>
+            <p>Keep your distance, no flash, no touching. The app teaches best practices for respectful, non-intrusive observation.</p>
+          </li>
+          <li class="reveal reveal-delay-1">
+            <h3>Photograph &amp; locate</h3>
+            <p>One photo is enough. The app automatically records the GPS position, date and time, then asks a few details about the observed activity.</p>
+          </li>
+          <li class="reveal reveal-delay-2">
+            <h3>Share with science</h3>
+            <p>Your sighting goes straight to conservation associations and organizations. You stay informed about the impact of your contribution.</p>
+          </li>
+        </ol>
+
+        <div class="ml-callout reveal">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <rect x="5" y="5" width="22" height="22" rx="4"/>
+            <path d="M5 12h22M5 20h22M12 5v22M20 5v22" opacity="0.5"/>
+            <circle cx="16" cy="16" r="4.5"/>
+          </svg>
+          <div>
+            <h3>The AI that knows every turtle</h3>
+            <p>Our recognition model analyses the facial scales of the photographed turtle: it identifies the species and assigns a unique code to each individual. The same turtle seen again years later, kilometres away, is recognized — no tag, no capture, no stress.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="fade-band fade-depth-abyss" aria-hidden="true"></div>
+
+    <!-- ===== −40 m — The data ===== -->
+    <section class="section data" id="data" aria-labelledby="data-title" data-depth="40">
+      <div class="container">
+        <div>
+          <p class="eyebrow reveal">For conservation organizations</p>
+          <h2 id="data-title" class="reveal">Field data, <em>at ocean scale.</em></h2>
+          <p class="lede reveal reveal-delay-1">Collected sightings are never public: they are reserved for associations and government organizations committed to sea turtle conservation.</p>
+          <ul class="data-points" role="list">
+            <li class="reveal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v18M3 12h18" opacity="0.4"/><circle cx="12" cy="12" r="9"/></svg>
+              <div>
+                <strong>Understand behaviour</strong>
+                <span>Feeding grounds, travel corridors, nesting sites: the data maps the real life of turtle populations.</span>
+              </div>
+            </li>
+            <li class="reveal reveal-delay-1">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>
+              <div>
+                <strong>Assess populations</strong>
+                <span>AI-powered individual identification enables non-invasive monitoring of population numbers, year after year.</span>
+              </div>
+            </li>
+            <li class="reveal reveal-delay-2">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+              <div>
+                <strong>Prioritize protection</strong>
+                <span>Organizations identify critical zones and focus their resources where the impact is greatest.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="data-visual reveal">
+          <svg viewBox="0 0 420 300" role="img" aria-labelledby="chart-title chart-desc" focusable="false">
+            <title id="chart-title">Illustration: growth of shared observations</title>
+            <desc id="chart-desc">Illustrative chart showing the increase in observations shared with conservation organizations over the seasons.</desc>
+            <g stroke="rgba(242,251,250,0.12)" stroke-width="1">
+              <line x1="40" y1="40" x2="40" y2="250"/>
+              <line x1="40" y1="250" x2="400" y2="250"/>
+              <line x1="40" y1="180" x2="400" y2="180" stroke-dasharray="3 6"/>
+              <line x1="40" y1="110" x2="400" y2="110" stroke-dasharray="3 6"/>
+            </g>
+            <path d="M40 235 C110 225 150 205 210 175 C270 145 320 110 400 65" fill="none" stroke="#49d6d0" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M40 235 C110 225 150 205 210 175 C270 145 320 110 400 65 L400 250 L40 250 Z" fill="rgba(73,214,208,0.12)"/>
+            <g fill="#ffd166">
+              <circle cx="120" cy="216" r="5"/>
+              <circle cx="210" cy="175" r="5"/>
+              <circle cx="305" cy="120" r="5"/>
+              <circle cx="400" cy="65" r="6"/>
+            </g>
+            <text x="40" y="278" fill="#b8dce2" font-size="14" font-family="sans-serif">Season 1</text>
+            <text x="340" y="278" fill="#b8dce2" font-size="14" font-family="sans-serif">Season 4</text>
+          </svg>
+          <figcaption>Every download multiplies field coverage: more eyes, more data, more protected turtles.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="fade-band fade-abyss-night" aria-hidden="true"></div>
+
+    <!-- ===== Back to shore — Partners ===== -->
+    <section class="section partners" id="partners" aria-labelledby="partners-title">
+      <div class="container">
+        <p class="eyebrow reveal">They stand with us</p>
+        <h2 id="partners-title" class="reveal">Partners carrying the mission</h2>
+        <p class="lede reveal reveal-delay-1">Airlines, associations and institutions join forces so that every sighting counts.</p>
+
+        <ul class="partner-grid" role="list">
+          <li class="partner-card reveal">
+            <span class="partner-name">Air Tahiti</span>
+            <span class="partner-role">Partner airline — French Polynesia</span>
+          </li>
+          <li class="partner-card reveal reveal-delay-1">
+            <span class="partner-name">Te mana o te moana</span>
+            <span class="partner-role">Sea turtle and ocean conservation association</span>
+          </li>
+          <li class="partner-card partner-join reveal reveal-delay-2">
+            <span class="partner-name">Your organization?</span>
+            <span class="partner-role">Join the network and access conservation data. <a href="https://www.linkedin.com/company/we-spot-turtles" rel="noopener">Get in touch</a></span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== The story ===== -->
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <div class="container">
+        <div>
+          <p class="eyebrow reveal">Our story</p>
+          <h2 id="story-title" class="reveal">Born of a meeting <em>between two oceans</em></h2>
+          <p class="reveal reveal-delay-1">It all began on the Tetiaroa atoll, in French Polynesia, where Nicolas joined an eco-volunteering mission monitoring nesting sites alongside the Te&nbsp;mana&nbsp;o&nbsp;te&nbsp;moana association. Back in France and now a mobile developer, he had one idea: put his skills at the service of the people protecting sea turtles.</p>
+          <p class="reveal reveal-delay-2">On the other side of the world, Caitlin — a passionate marine advocate who grew up on the coast of Western Australia — envisioned an app to teach the public how to observe turtles without disturbing them, turning every encounter into a contribution to science. In early 2023, their paths crossed. We&nbsp;Spot&nbsp;Turtles! was born.</p>
+          <blockquote class="reveal reveal-delay-2">
+            <p>Every turtle you encounter is a data point asleep. We wake it up.</p>
+            <footer>Caitlin &amp; Nicolas, co-founders</footer>
+          </blockquote>
+        </div>
+
+        <div class="story-visual reveal" aria-hidden="true">
+          <svg viewBox="0 0 520 400" focusable="false">
+            <rect width="520" height="400" fill="#050d1c"/>
+            <circle cx="420" cy="70" r="38" fill="#f5e9d7" opacity="0.9"/>
+            <circle cx="404" cy="62" r="34" fill="#050d1c"/>
+            <g fill="#f2fbfa" opacity="0.8">
+              <circle cx="60" cy="50" r="1.8"/><circle cx="140" cy="90" r="1.2"/><circle cx="230" cy="40" r="1.5"/>
+              <circle cx="310" cy="100" r="1.2"/><circle cx="90" cy="140" r="1.3"/><circle cx="480" cy="150" r="1.4"/>
+              <circle cx="200" cy="130" r="1"/><circle cx="360" cy="60" r="1.2"/>
+            </g>
+            <path d="M0 260 Q130 235 260 255 T520 250 V400 H0 Z" fill="#0b2233"/>
+            <path d="M0 300 Q130 280 260 296 T520 292 V400 H0 Z" fill="#f5e9d7" opacity="0.16"/>
+            <ellipse cx="180" cy="330" rx="34" ry="20" fill="#0b5c70"/>
+            <circle cx="219" cy="318" r="10" fill="#0b5c70"/>
+            <path d="M150 322c-10-6-19-7-28-3 7 8 16 10 26 8z" fill="#0b5c70"/>
+            <path d="M162 348c-7 5-9 10-8 16 7-1 12-5 15-11z" fill="#0b5c70"/>
+            <path d="M226 344c5 4 6 9 5 14-6-1-10-4-13-10z" fill="#0b5c70"/>
+            <g stroke="#f5e9d7" stroke-width="2" opacity="0.5" stroke-linecap="round">
+              <path d="M255 355c8-2 15-2 22 0M285 350c8-2 15-2 22 0M315 345c8-2 15-2 22 0"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="fade-band fade-night-deep" aria-hidden="true"></div>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <p class="eyebrow reveal">Frequently asked questions</p>
+        <h2 id="faq-title" class="reveal">Everything to know before you dive in</h2>
+
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>Is the app free?</summary>
+            <div class="faq-answer">
+              <p>Yes, completely free, on both iOS and Android. No in-app purchase is needed to report your sightings.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Who can see my sightings?</summary>
+            <div class="faq-answer">
+              <p>Your sightings are not public. They are only accessible to associations and government organizations involved in sea turtle conservation. This is an essential safeguard against poaching and disturbance of sensitive sites.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Do I need to be an expert to contribute?</summary>
+            <div class="faq-answer">
+              <p>Not at all. The app guides you step by step: a photo, a GPS position and a few details are enough. Automatic facial-scale recognition even helps identify the species for you.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>How do I watch a turtle without disturbing it?</summary>
+            <div class="faq-answer">
+              <p>Keep your distance, never touch the animal, don’t block its path and avoid flash photography. On the beach, stay well back from nests and nesting females, with lights off.</p>
+              <p>The app details respectful observation practices for every situation.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Where does the app work?</summary>
+            <div class="faq-answer">
+              <p>Anywhere in the world. From French Polynesia to Australia, from the Caribbean to the Mediterranean: wherever you encounter a sea turtle, your sighting counts.</p>
+            </div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>What if I find an injured turtle or one in distress?</summary>
+            <div class="faq-answer">
+              <p>Do not handle it and immediately contact your local authorities or regional stranding network. Then report the observation in the app so the relevant organizations keep a record of it.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Final CTA — the emergence ===== -->
+    <section class="finale" aria-labelledby="finale-title">
+      <div class="stars" aria-hidden="true">
+        <svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <g fill="#f2fbfa">
+            <circle cx="120" cy="80" r="1.6" opacity="0.9"/><circle cx="340" cy="140" r="1.1" opacity="0.7"/>
+            <circle cx="560" cy="60" r="1.4" opacity="0.8"/><circle cx="760" cy="180" r="1.1" opacity="0.6"/>
+            <circle cx="980" cy="90" r="1.5" opacity="0.9"/><circle cx="1200" cy="150" r="1.2" opacity="0.7"/>
+            <circle cx="1350" cy="60" r="1.5" opacity="0.8"/><circle cx="220" cy="220" r="1" opacity="0.6"/>
+            <circle cx="660" cy="260" r="1.2" opacity="0.5"/><circle cx="1100" cy="240" r="1" opacity="0.6"/>
+            <circle cx="460" cy="200" r="1.3" opacity="0.7"/><circle cx="880" cy="40" r="1.2" opacity="0.8"/>
+          </g>
+        </svg>
+      </div>
+      <div class="container">
+        <p class="eyebrow reveal">Tonight, somewhere, a nest hatches</p>
+        <h2 id="finale-title" class="reveal">The next sighting could change everything. <em>Make it count.</em></h2>
+        <p class="lede reveal reveal-delay-1">Download We&nbsp;Spot&nbsp;Turtles! and join the worldwide community watching over sea turtles.</p>
+
+        <div class="store-buttons reveal reveal-delay-2">
+          <a class="store-btn on-dark" href="https://apps.apple.com/app/we-spot-turtles/id6452721917" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.05 12.54c-.03-2.89 2.36-4.28 2.47-4.35-1.35-1.97-3.44-2.24-4.18-2.27-1.78-.18-3.47 1.05-4.37 1.05-.9 0-2.29-1.02-3.77-1-1.94.03-3.72 1.13-4.72 2.86-2.01 3.49-.51 8.66 1.45 11.49.96 1.39 2.1 2.94 3.6 2.88 1.45-.06 2-.93 3.75-.93s2.24.93 3.77.9c1.56-.03 2.55-1.41 3.5-2.8 1.1-1.61 1.56-3.17 1.58-3.25-.03-.02-3.04-1.17-3.08-4.58zM14.16 4.1c.8-.97 1.34-2.32 1.19-3.66-1.15.05-2.55.77-3.38 1.74-.74.85-1.39 2.22-1.22 3.53 1.29.1 2.6-.65 3.41-1.61z"/></svg>
+            <span><span class="store-kicker">Download on the</span><span class="store-name">App&nbsp;Store</span></span>
+          </a>
+          <a class="store-btn on-dark" href="https://play.google.com/store/apps/details?id=fr.altplusun.we_spot_turtles" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3.6 1.8c-.36.38-.6.97-.6 1.73v16.93c0 .77.24 1.36.6 1.74l.1.09L13.24 12.8v-.22L3.7 1.71l-.1.09zm12.94 13.3l-3.3-3.3v-.22l3.3-3.3.08.04 3.9 2.22c1.12.63 1.12 1.67 0 2.31l-3.9 2.21-.08.04zm-.08-6.9L13.24 11 4.4 2.17c.4-.42 1.05-.47 1.79-.05l10.27 5.98zm0 7.6L6.19 21.77c-.74.43-1.4.38-1.79-.04L13.24 13l3.22 2.8z"/></svg>
+            <span><span class="store-kicker">Get it on</span><span class="store-name">Google&nbsp;Play</span></span>
+          </a>
+        </div>
+
+        <svg class="hatchlings" viewBox="0 0 420 90" aria-hidden="true" focusable="false">
+          <path d="M0 70 Q105 55 210 66 T420 62 V90 H0 Z" fill="#f5e9d7" opacity="0.14"/>
+          <g fill="#49d6d0">
+            <ellipse cx="80" cy="62" rx="13" ry="8"/><circle cx="95" cy="57" r="4.5"/>
+            <ellipse cx="210" cy="55" rx="11" ry="7"/><circle cx="223" cy="51" r="4"/>
+            <ellipse cx="330" cy="64" rx="12" ry="7.5"/><circle cx="344" cy="59" r="4.2"/>
+          </g>
+          <g stroke="#f5e9d7" stroke-width="1.6" opacity="0.4" stroke-linecap="round">
+            <path d="M40 74c6-1.5 11-1.5 16 0M120 70c6-1.5 11-1.5 16 0M175 64c6-1.5 11-1.5 16 0M255 62c6-1.5 11-1.5 16 0M295 70c6-1.5 11-1.5 16 0M370 70c6-1.5 11-1.5 16 0"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="/en/" aria-label="We Spot Turtles! — Home">
+            <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <ellipse cx="24" cy="26" rx="13" ry="10" fill="#49d6d0"/>
+              <path d="M24 18c4 0 7.5 3.2 7.5 8s-3.5 8-7.5 8-7.5-3.2-7.5-8 3.5-8 7.5-8z" fill="#0b5c70"/>
+              <path d="M24 20.5l4.6 3.3-1.8 5.4h-5.6l-1.8-5.4z" fill="#49d6d0"/>
+              <circle cx="24" cy="12.5" r="4" fill="#49d6d0"/>
+              <path d="M9 22c-2.5-1-4.5-.5-6 1 1.8 1.5 4 1.8 6.5 1.2z" fill="#49d6d0"/>
+              <path d="M39 22c2.5-1 4.5-.5 6 1-1.8 1.5-4 1.8-6.5 1.2z" fill="#49d6d0"/>
+              <path d="M13 34c-1.8 1.2-2.5 2.8-2.2 4.6 1.9-.3 3.4-1.4 4.4-3.2z" fill="#49d6d0"/>
+              <path d="M35 34c1.8 1.2 2.5 2.8 2.2 4.6-1.9-.3-3.4-1.4-4.4-3.2z" fill="#49d6d0"/>
+            </svg>
+            We&nbsp;Spot&nbsp;Turtles!
+          </a>
+          <p>Citizen science in the service of sea turtles. Observe, report, protect — anywhere in the world.</p>
+        </div>
+        <nav aria-label="Site links">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="#observations">Observations</a></li>
+            <li><a href="#how-it-works">How it works</a></li>
+            <li><a href="#data">The data</a></li>
+            <li><a href="#partners">Partners</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Download &amp; follow</h2>
+          <ul>
+            <li><a href="https://apps.apple.com/app/we-spot-turtles/id6452721917" rel="noopener">App Store (iOS)</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=fr.altplusun.we_spot_turtles" rel="noopener">Google Play (Android)</a></li>
+            <li><a href="https://www.instagram.com/wespotturtles/" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.linkedin.com/company/we-spot-turtles" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 We Spot Turtles! — All rights reserved.</p>
+        <p><a href="/" lang="fr" hreflang="fr">Version française</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Depth meter (decorative) -->
+  <div class="depth-meter" aria-hidden="true" data-depth-meter hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" focusable="false"><path d="M12 3v14M12 21v-1M7 12l5 5 5-5" opacity="0.9"/></svg>
+    <span data-depth-value>0 m</span>
+  </div>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

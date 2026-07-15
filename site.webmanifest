@@ -1,0 +1,13 @@
+{
+  "name": "We Spot Turtles!",
+  "short_name": "WST",
+  "description": "Science participative : signalez vos observations de tortues marines.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#041e2b",
+  "theme_color": "#041e2b",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
